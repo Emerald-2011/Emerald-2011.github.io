@@ -1,0 +1,281 @@
+<head>
+    <meta charset="utf-8">
+    <title>Главная страница | Мемокот</title>
+    <style>
+@keyframes nav-pic_img_animation {
+    0%, 100% {
+        transform: rotateX(0deg);
+    }
+
+    50% {
+        transform: rotateX(90deg);
+    }
+}
+
+
+
+    html {
+  --looks-main-20: hsl(51deg 100% 20%);
+  --looks-main-30: hsl(51deg 100% 30%);
+  --looks-main-40: hsl(51deg 100% 40%);
+  --looks-main-50: hsl(51deg 100% 50%);
+  --looks-main-60: hsl(51deg 100% 60%);
+  --looks-main-70: hsl(51deg 100% 70%);
+  --looks-main-80: hsl(51deg 100% 80%);
+  --looks-main-90: hsl(51deg 100% 90%);
+  --looks-bg: white;
+  --ui-main-20: hsl(0deg 0% 20%);
+  --ui-main-30: hsl(0deg 0% 30%);
+  --ui-main-40: hsl(0deg 0% 40%);
+  --ui-main-50: hsl(0deg 0% 50%);
+  --ui-main-60: hsl(0deg 0% 60%);
+  --ui-main-70: hsl(0deg 0% 70%);
+  --ui-main-80: hsl(0deg 0% 80%);
+  --ui-main-90: hsl(0deg 0% 90%);
+  --link-50: hsl(30deg 100% 50%);
+  --link-90: hsl(30deg 100% 90%);
+  --text: hsl(225deg 15% 40%);
+        ::selection { 
+            background: #ff5e6b; 
+            border-radius: 10px;
+            color: #fff;
+   }
+}
+
+        body {
+            font-family: "Noto Sans", sans-serif;
+            color: #575e75;
+            margin: 0;
+            padding: 0;
+        }
+
+        .nav img {
+            width: 70px; 
+            height: 50px;
+            margin-right: 5px;
+            transition: 0.3;
+        }
+
+        .nav img:hover  {
+         animation: 3s infinite nav-pic_img_animation ease-in-out;
+        }
+
+        .nav b {
+             margin: 0;
+             font-size: 32px;
+             position: relative;
+        }
+
+        .nav a {
+             top: -10px;
+        }
+
+
+        div.nav {
+            background-color: #3f98ff;
+            height: 60px;
+            color: #FFFFFF;
+            box-shadow: 0px 1px 10px -3px #000000;
+            width: clac(100%-40px);
+            display: flex;
+            align-items: center; /* Выравнивание по вертикали */
+            justify-content: center;
+            padding: 0 20px;
+        }
+
+        div.content {
+            display: flex;
+            flex-wrap: wrap; /* Добавляем перенос на новую строку */
+            justify-content: center;
+            padding: 20px;
+        }
+
+        div.information {
+            border-color: #575e75;
+            border-width: 3.5px;
+            border-radius: 10px;
+            background-color: #fff;
+            transition: 0.3s;
+            border-style: solid;
+            width: calc(30% - 20px);
+            min-width: 250px;
+            height: auto;
+            min-height: 50px;
+            margin: 10px; 
+            padding: 20px; 
+            box-sizing: border-box;
+        }
+
+
+        a { text-decoration: none; }
+        .link {
+        text-decoration: none;
+        font-family: "Noto Sans", sans-serif;
+        color: #575e75;
+        border-color: #4e5b85;
+        transition: 0.3s;
+        border-width: 3px;
+        border-radius: 20px;
+        border-style: dashed;
+        width: auto;
+        min-height: 15px;
+        margin: 10px; 
+        padding: 10px;
+        max-width: 130px;
+        transition: 0.3;
+        background-color: #e9ecf7;
+        }
+
+        link.center {
+            justify-content: center;
+            display: flex;
+            min-width: 50%;
+        }
+
+        div.part2 {
+            width: 100%;
+            background-color: #f4d990;
+            height: auto;
+            color: #2a2e3a;
+        }
+
+        .link:hover {
+            border-color: #8992b1;
+        background-color: #e3ebf1;
+        }
+
+        div.content_group.image-and-text {
+         display: flex;
+         align-items: center;
+         gap: 50px;
+        }
+
+        div.content_group.image-and-text.left {
+         flex-direction: row;
+        }
+
+        div.content_group.image-and-text.right {
+         flex-direction: row-reverse;
+        }       
+        div.content_group.image-and-text > div {
+         display: flex;
+         flex-direction: column;
+         flex-wrap: wrap;
+         gap: 20px;
+         max-width: 900px;
+         width: 50%;
+        }  
+
+        div.content_group.image-and-text > img {
+         max-width: 700px;
+         width: 50%;
+        }
+
+
+    div.content_group.contributors-list {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        background-color:  #fff;
+        border: 3.5px solid #575e75;
+        border-radius: 10px;
+        padding: 20px;
+        width: min(calc(100% - 40px), 700px);
+        flex-direction: row; 
+    }
+
+    .button {
+      display: flex;
+       flex-direction: column;
+       justify-content: center;
+       align-items: center;
+      gap: 20px;
+        background: var(--ui-main-90);
+          color: var(--text);
+          font-size: 25px;
+          border-bottom: 2px solid var(--ui-main-70);
+          border-radius: 10px;
+          padding: 13px;
+        font-weight: normal;
+          text-decoration: none;
+          transition: 0.3s linear;
+    }
+
+    a.link2 {
+    border-radius: 10px;
+    padding: 2px 5px;
+    background: var(--link-90);
+    color: var(--link-50);
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s linear;
+    }
+    .button:hover {
+          background: var(--button-hov-bg)!important;
+          color: var(--button-hov-text)!important;
+          border-bottom-color: var(--button-hov-border)!important;
+    }
+
+    div.content_group.contributors-list > .button.contributor-type1
+ {
+    --button-hov-bg: #cccccc;
+    --button-hov-border: #878686; }
+
+        div.content_group.contributors-list > .button.contributor-type1 > img {
+width: 50px;
+height: 50px;
+border-radius: 8px;
+}
+     </style>
+</head>
+<body>
+    <div class="nav"> 
+        <a href="/" style="text-decoration:none; color: #fff;">
+            <b style="font-size: 32px; margin: 15px;">
+                <img width="70px" height="50px" src='https://www.svgrepo.com/show/524392/cat.svg'>
+                <a>Мемо-кот</a>
+            </b>
+        </a>
+    </div>
+
+    <div class="content">     
+      <div class="content_group image-and-text left">   
+        <img id="image1" class="sizeconrol" src="data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgeG1sbnM6eGxpbms9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkveGxpbmsiIHdpZHRoPSIyMzEuNzI3MjgiIGhlaWdodD0iMTkzLjM4ODUyIiB2aWV3Qm94PSIwLDAsMjMxLjcyNzI4LDE5My4zODg1MiI+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoLTEyNC4xMzYzNiwtODMuODgwNzUpIj48ZyBzdHJva2UtbWl0ZXJsaW1pdD0iMTAiPjxwYXRoIGQ9Ik0zMTkuMzE3MjksMjI5LjAxMjQxYy00MC43NDM2MSw1Ny45MTgwMiAtOTguMzE1NjMsNTQuNTE5MDkgLTEzMi44OSwzMS4zMTMwN2MtMzQuNTc0MzgsLTIzLjIwNjAxIC0zOS4wNTg1MiwtODAuNDMxNDIgLTYuMzE0OSwtMTI1LjM0OTQ2YzMyLjc0MzYxLC00NC45MTgwMiA5MC4zMTU2MywtNjAuNTE5MDkgMTI0Ljg5LC0zNy4zMTMwN2MzNC41NzQzOCwyMy4yMDYwMSA0Ny4wNTg1Miw4Ni40MzE0MiAxNC4zMTQ5LDEzMS4zNDk0NnoiIGZpbGw9IiNmZmY1YWQiIGZpbGwtcnVsZT0ibm9uemVybyIgc3Ryb2tlPSIjY2NjNDhhIiBzdHJva2Utd2lkdGg9IjIuNSIgc3Ryb2tlLWxpbmVjYXA9ImJ1dHQiIHN0cm9rZS1saW5lam9pbj0ibWl0ZXIiLz48cGF0aCBkPSIiIGZpbGw9IiM2ZjlmNTQiIGZpbGwtcnVsZT0ibm9uemVybyIgc3Ryb2tlPSJub25lIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJidXR0IiBzdHJva2UtbGluZWpvaW49Im1pdGVyIi8+PGcgZmlsbC1ydWxlPSJub256ZXJvIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lam9pbj0ibWl0ZXIiPjxwYXRoIGQ9IiIgZmlsbD0iIzFmYTJkZSIgc3Ryb2tlPSIjMDA2N2RiIiBzdHJva2UtbGluZWNhcD0iYnV0dCIvPjxwYXRoIGQ9IiIgZmlsbD0iI2YwZjBmMCIgc3Ryb2tlPSIjYmNiY2JjIiBzdHJva2UtbGluZWNhcD0iYnV0dCIvPjxwYXRoIGQ9IiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYmNiY2JjIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2JjYmNiYyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZDNkM2QzIiBzdHJva2UtbGluZWNhcD0icm91bmQiPjxwYXRoIGQ9IiIvPjxwYXRoIGQ9IiIvPjxwYXRoIGQ9IiIvPjwvZz48cGF0aCBkPSIiIGZpbGw9IiNmMGYwZjAiIHN0cm9rZT0iI2JjYmNiYyIgc3Ryb2tlLWxpbmVjYXA9ImJ1dHQiLz48L2c+PGcgZmlsbC1ydWxlPSJub256ZXJvIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lam9pbj0ibWl0ZXIiPjxwYXRoIGQ9IiIgZmlsbD0iIzFmYTJkZSIgc3Ryb2tlPSIjMDA2N2RiIiBzdHJva2UtbGluZWNhcD0iYnV0dCIvPjxwYXRoIGQ9IiIgZmlsbD0iI2YwZjBmMCIgc3Ryb2tlPSIjYmNiY2JjIiBzdHJva2UtbGluZWNhcD0iYnV0dCIvPjxwYXRoIGQ9IiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYmNiY2JjIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2JjYmNiYyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZDNkM2QzIiBzdHJva2UtbGluZWNhcD0icm91bmQiPjxwYXRoIGQ9IiIvPjxwYXRoIGQ9IiIvPjxwYXRoIGQ9IiIvPjwvZz48cGF0aCBkPSIiIGZpbGw9IiNmMGYwZjAiIHN0cm9rZT0iI2JjYmNiYyIgc3Ryb2tlLWxpbmVjYXA9ImJ1dHQiLz48L2c+PHBhdGggZD0iTTM1NC44NjM2NCwxMTAuNjkxODZjMCwxNC4yNTUwOCAtMTEuODE4NjcsMjUuODExMTEgLTI2LjM5NzczLDI1LjgxMTExYy0xNC41NzkwNiwwIC0yNi4zOTc3MywtMTEuNTU2MDMgLTI2LjM5NzczLC0yNS44MTExMWMwLC0xNC4yNTUwOCAxMS44MTg2NywtMjUuODExMTEgMjYuMzk3NzMsLTI1LjgxMTExYzE0LjU3OTA2LDAgMjYuMzk3NzMsMTEuNTU2MDMgMjYuMzk3NzMsMjUuODExMTF6IiBmaWxsPSIjZmZhZGFkIiBmaWxsLXJ1bGU9Im5vbnplcm8iIHN0cm9rZT0iI2NjOGI4YiIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0iYnV0dCIgc3Ryb2tlLWxpbmVqb2luPSJtaXRlciIvPjxwYXRoIGQ9Ik0xNTcuODYzNjQsMTk3LjUwMjk2YzAsOC44MzY1NSAtNy4zMjYyNSwxNiAtMTYuMzYzNjQsMTZjLTkuMDM3MzksMCAtMTYuMzYzNjQsLTcuMTYzNDUgLTE2LjM2MzY0LC0xNmMwLC04LjgzNjU1IDcuMzI2MjUsLTE2IDE2LjM2MzY0LC0xNmM5LjAzNzM5LDAgMTYuMzYzNjQsNy4xNjM0NSAxNi4zNjM2NCwxNnoiIGZpbGw9IiNhZGZmYzgiIGZpbGwtcnVsZT0ibm9uemVybyIgc3Ryb2tlPSIjOGZjYzhiIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJidXR0IiBzdHJva2UtbGluZWpvaW49Im1pdGVyIi8+PHBhdGggZD0iTTE5MS44NjM2NCwyNDQuMDgwNzNjMCwxMy40ODgwMiAtMTEuMTgyNywyNC40MjIyMiAtMjQuOTc3MjcsMjQuNDIyMjJjLTEzLjc5NDU3LDAgLTI0Ljk3NzI3LC0xMC45MzQyMSAtMjQuOTc3MjcsLTI0LjQyMjIyYzAsLTEzLjQ4ODAyIDExLjE4MjcsLTI0LjQyMjIyIDI0Ljk3NzI3LC0yNC40MjIyMmMxMy43OTQ1NywwIDI0Ljk3NzI3LDEwLjkzNDIxIDI0Ljk3NzI3LDI0LjQyMjIyeiIgZmlsbD0iI2FkYzdmZiIgZmlsbC1ydWxlPSJub256ZXJvIiBzdHJva2U9IiM4YmE5Y2MiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9ImJ1dHQiIHN0cm9rZS1saW5lam9pbj0ibWl0ZXIiLz48cGF0aCBkPSIiIGZpbGw9IiNlOGNjYWIiIGZpbGwtcnVsZT0ibm9uemVybyIgc3Ryb2tlPSIjMDAwMDAwIiBzdHJva2Utd2lkdGg9IjEuNSIgc3Ryb2tlLWxpbmVjYXA9ImJ1dHQiIHN0cm9rZS1saW5lam9pbj0ibWl0ZXIiLz48cGF0aCBkPSIiIGZpbGw9IiNlOGNjYWIiIGZpbGwtcnVsZT0ibm9uemVybyIgc3Ryb2tlPSIjMDAwMDAwIiBzdHJva2Utd2lkdGg9IjEuNSIgc3Ryb2tlLWxpbmVjYXA9ImJ1dHQiIHN0cm9rZS1saW5lam9pbj0ibWl0ZXIiLz48cGF0aCBkPSIiIGZpbGw9IiNmZmZmZmYiIGZpbGwtcnVsZT0ibm9uemVybyIgc3Ryb2tlPSIjMDAwMDAwIiBzdHJva2Utd2lkdGg9IjEuNSIgc3Ryb2tlLWxpbmVjYXA9ImJ1dHQiIHN0cm9rZS1saW5lam9pbj0ibWl0ZXIiLz48cGF0aCBkPSIiIGZpbGw9IiNmZmZmZmYiIGZpbGwtcnVsZT0ibm9uemVybyIgc3Ryb2tlPSIjMDAwMDAwIiBzdHJva2Utd2lkdGg9IjEuNSIgc3Ryb2tlLWxpbmVjYXA9ImJ1dHQiIHN0cm9rZS1saW5lam9pbj0ibWl0ZXIiLz48cGF0aCBkPSIiIGZpbGw9IiMwMDAwMDAiIGZpbGwtcnVsZT0ibm9uemVybyIgc3Ryb2tlPSIjMDAwMDAwIiBzdHJva2Utd2lkdGg9IjEuNSIgc3Ryb2tlLWxpbmVjYXA9ImJ1dHQiIHN0cm9rZS1saW5lam9pbj0ibWl0ZXIiLz48cGF0aCBkPSIiIGZpbGw9IiMwMDAwMDAiIGZpbGwtcnVsZT0ibm9uemVybyIgc3Ryb2tlPSIjMDAwMDAwIiBzdHJva2Utd2lkdGg9IjEuNSIgc3Ryb2tlLWxpbmVjYXA9ImJ1dHQiIHN0cm9rZS1saW5lam9pbj0ibWl0ZXIiLz48ZyBmaWxsPSIjZmZmZmZmIiBmaWxsLXJ1bGU9Im5vbnplcm8iIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSIxLjUiIHN0cm9rZS1saW5lY2FwPSJidXR0IiBzdHJva2UtbGluZWpvaW49Im1pdGVyIj48cGF0aCBkPSIiLz48cGF0aCBkPSIiLz48L2c+PGcgZmlsbD0iI2ZmZmZmZiIgZmlsbC1ydWxlPSJub256ZXJvIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtbGluZWNhcD0iYnV0dCIgc3Ryb2tlLWxpbmVqb2luPSJtaXRlciI+PHBhdGggZD0iIi8+PHBhdGggZD0iIi8+PC9nPjxnIGZpbGw9IiNmZmZmZmYiIGZpbGwtcnVsZT0ibm9uemVybyIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjEuNSIgc3Ryb2tlLWxpbmVjYXA9ImJ1dHQiIHN0cm9rZS1saW5lam9pbj0ibWl0ZXIiPjxwYXRoIGQ9IiIvPjxwYXRoIGQ9IiIvPjwvZz48ZyBmaWxsPSIjZmZmZmZmIiBmaWxsLXJ1bGU9Im5vbnplcm8iIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSIxLjUiIHN0cm9rZS1saW5lY2FwPSJidXR0IiBzdHJva2UtbGluZWpvaW49Im1pdGVyIj48cGF0aCBkPSIiLz48cGF0aCBkPSIiLz48L2c+PGcgc3Ryb2tlLXdpZHRoPSIxLjUiPjxwYXRoIGQ9Ik0yNjEuMjk2ODksMjE4Ljg4MDM0YzAuMzA2ODQsNy43OTU2NSAtMC4zNTU3Niw5LjQ0NTM4IC0xLjUzMDgsMTAuNzk0NzRjLTEuMjAwNDQsMS4zNzg1NCAtMi45Mzg1OSwyLjM3MjA2IC00Ljk5MzIxLDIuNDUyOTNjLTQuMDY1NzcsMC4xNjAwMyAtNy40MDY0OSwtMC44NDc0NCAtOC4wMjY3OSwtMTYuNjA3MjljLTAuMTYxNzgsLTQuMTEwMzYgLTAuNDY4MjUsLTkuMjc1NzIgLTAuMjAzNjMsLTEyLjgyMjI5YzAuNzQ5OTgsLTEwLjA1MTYxIDMuMjY0MTcsLTExLjk0NTc3IDYuMjY5NTUsLTEyLjA2NDA3YzMuMDA1MzYsLTAuMTE4MjggNS42NjA2NiwxLjU3MjQgNy4xOTgzNSwxMS41MzM5N2MwLjU0MjU0LDMuNTE0NzggMS4xMjQ3NSwxMi42MDE2NSAxLjI4NjUzLDE2LjcxMjAxeiIgZmlsbD0iI2ZmYWIxOSIgZmlsbC1ydWxlPSJub256ZXJvIiBzdHJva2U9IiMwMDAwMDAiIHN0cm9rZS1saW5lY2FwPSJidXR0IiBzdHJva2UtbGluZWpvaW49Im1pdGVyIi8+PGcgZmlsbC1ydWxlPSJldmVub2RkIj48cGF0aCBkPSJNMjM2LjAyMjg5LDIxMS41NzgxM2MxLjE1OTY4LDAuMTY1OTEgMy42NDQ3LDAuNTgwNjEgMi4wNjk3Myw1Ljc5OWMtMS41NzQ5Nyw1LjIxODM5IC05Ljg1OTQyLDguOTQ0MzUgLTEwLjg1MzUzLDkuMjc1NWMtMy44MTA3OSwxLjQwNzQ1IC04LjUzMjgxLDIuOTgwMzcgLTE0LjMzMTM5LDIuOTc5MThjLTE2LjgxNTksMC4wNzkzOCAtMjIuMzYyNjQsLTE2LjE1Nzc4IC0xOC4zODU2LC0yMC4zODE2NGMzLjg1Mjc3LC00LjE4MjQ3IDkuMzE4MDgsNS4xNzkyMiAxOC4xODA4NCw4Ljk5MTUzYzMuODkyOTgsMS43NDAzOCA3LjgyNzc2LDEuNTM0MDkgMTEuMDE3MDcsMS4xNjE5OGM0LjQ3MzMyLC0wLjY2MTc3IDEwLjk3NzU0LC04LjA3NDM0IDEyLjMwMjg4LC03LjgyNTU2eiIgZmlsbD0iI2ZmYWIxOSIgc3Ryb2tlPSIjMDAwMDAwIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNMjAxLjg1MjYzLDIxMS43NzgxOWMzLjEwNTgzLDIuNjkyODQgOC41MzA5NCw2LjEzMTY4IDguNTMwOTQsNi4xMzE2OGMwLDAgLTQuOTcwMywwLjQxMzE3IC02Ljg3NjE1LDMuMzk0OWMtMS41NzQzOCwyLjMxOTExIC0wLjE2NjY4LDQuODg3MzQgMC4zNzE2MSw1LjY3NDRjLTIuMTUzNTQsLTEuMDc3MzIgLTQuODg2ODMsLTIuNjUxNzggLTcuNTc4MjMsLTYuNTg3MDljLTIuNjkxMzksLTMuOTM1MzEgLTMuMTg3MjUsLTkuNTY4MzEgLTAuOTUwMzQsLTExLjE0MTc2YzIuMzE5NywtMS4zMjQ5MiAzLjU2MTkyLDAuMzMyMDggNi41MDIxNywyLjUyNzg2eiIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSJub25lIiBzdHJva2UtbGluZWNhcD0iYnV0dCIgc3Ryb2tlLWxpbmVqb2luPSJtaXRlciIvPjwvZz48cGF0aCBkPSJNMjUyLjEwMTIyLDIxNC4wOTU4OWwtMC44MzYzMSwyNy44OTk0NWMwLDAgOS40MTk5NSwtMi40MTE5NSA4LjcxNzI0LDguODI0OTNjLTAuMTc1NjgsMy42OTY4MyAtMTQuMjA3NTksMy40MDEwOCAtMTguMDc0MjYsMi44MDk1OWMtMy42ODkyMywtMC41OTE0OSAtNS4wOTExNCwtMi4yMTgwOSAtNC43NDE1NCwtNS4zMjQ5YzAuNTI4NzksLTYuMjEwNjcgMS4xOTIwNiwtMjguOTQ4MjMgMS4xOTIwNiwtMjguOTQ4MjMiIGZpbGw9IiNmZmFiMTkiIGZpbGwtcnVsZT0ibm9uemVybyIgc3Ryb2tlPSIjMDAwMDAwIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48ZyBmaWxsLXJ1bGU9ImV2ZW5vZGQiPjxwYXRoIGQ9Ik0yNDkuNjM1NDgsMjE5LjM3MjQ0Yy0zLjI2NTU2LDIuMTg3MDcgLTEyLjUyNDIyLDEuODExNDUgLTEyLjUyNDIyLDEuODExNDVjLTUuMTIxMzcsLTEuMTQ4ODIgLTcuMjA0OTQsLTIuNDQ4MDcgLTguNjcxMzMsLTQuNDc4MDJjLTIuODgwOTMsLTMuOTg4MTIgLTEuMzQ1NDQsLTkuNjQwMzYgLTEuNTM4NywtMTQuNDE2NTljLTAuMDMzMTEsLTYuMjg5NTIgMC40MjM4MywtMTEuNTkwODUgNy45MzcxMywtMTQuMzc5NzZjNC4xMzM3NCwtMS43ODEwMiA4Ljk4NDk3LDIuNjcyNzkgMTEuMzY4NDcsMS4wNDgyNmMzLjYwOTYyLC0yLjM4MTA1IDYuMjQyMDMsMy4zODIgNi45NTgyMSw2Ljc4NzY1YzAsMCAwLjk4NDE2LDUuMDg3MTIgMC44NDE4MSw4LjA5OTA1Yy0wLjIwMTY0LDMuNjY0MTQgLTAuMjY2NzYsOC4wNTI4OSAtMC45ODUzOCw5Ljg4MTRjMCwwIC0wLjEyMDQ1LDMuNDU5NTEgLTMuMzg2MDIsNS42NDY1NnoiIGZpbGw9IiNmZmFiMTkiIHN0cm9rZT0iIzAwMDAwMCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTI0OS4xNzYxMiwyMTQuOTM5NjJjLTAuOTk5MDQsMC45MTUxNyAtNC43NDk4LDAuOTQwMzUgLTcuNTY0ODksMC4zNjg3NmMtNi4wMjE4MSwtMC43NjY5MiAtNS45NjI1MywtNC45ODU0MyAtNS44NjUyMiwtOS44MTY0MWMwLjM1NTc4LC0zLjkxMzE1IDEuMTg1LC05LjMyMTY4IDguMTk1NDksLTkuMTg0MDRjNi42NDk5OSwwLjA1MjI2IDYuOTQzMzgsNC45MTUzNyA2Ljk0MzM4LDQuOTE1MzdjMC41MTYxNSw4LjkwNDA5IDAuODA3NzYsMTEuNDExMDcgLTEuNzA4NzUsMTMuNzE2MzF6IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJidXR0IiBzdHJva2UtbGluZWpvaW49Im1pdGVyIi8+PC9nPjxwYXRoIGQ9Ik0yNDEuMzYxMTQsMjE5LjMzNDk2bC0wLjgzNjMxLDI3LjExMzU5YzAsMCA5LjQxOTk1LC0yLjQxMTk1IDguNzE3MjQsOC44MjQ5M2MtMC4xNzU2OCwzLjY5NjgzIC0xNC4yMDc1OSwzLjQwMTA4IC0xOC4wNzQyNiwyLjgwOTU5Yy0zLjY4OTIzLC0wLjU5MTQ5IC01LjA5MTE0LC0yLjIxODA5IC00Ljc0MTU0LC01LjMyNDljMC41Mjg3OSwtNi4yMTA2NyAxLjE5MjA2LC0zOS4xNjQ0MSAxLjE5MjA2LC0zOS4xNjQ0MSIgZmlsbD0iI2ZmYWIxOSIgZmlsbC1ydWxlPSJub256ZXJvIiBzdHJva2U9IiMwMDAwMDAiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxnPjxpbWFnZSB4PSIxMzcuNzkyODMiIHk9Ii0xOTkuNjMzNzEiIHRyYW5zZm9ybT0icm90YXRlKDk1LjY5NDYxKSBzY2FsZSgxLjM2Mzg3LDEuMzYzODcpIiB3aWR0aD0iMjYiIGhlaWdodD0iMjQiIHhsaW5rOmhyZWY9ImRhdGE6aW1hZ2UvcG5nO2Jhc2U2NCxpVkJPUncwS0dnb0FBQUFOU1VoRVVnQUFBQm9BQUFBWUNBWUFBQURrZ3UzRkFBQUFBWE5TUjBJQXJzNGM2UUFBQVc1SlJFRlVTRXU5bHI5THcwQWN4UTM0STFiVVVrc3hvRGhVVUNLTzdwMGNIUHhqM1hSeWNIY1F0VUVMU2lpQnhOYmEwamJpb1BET0Y4elhwTGJDTjFsZUw5Znk3blB2M1ZGcjdwL1A2Wjd6T2VtbloxNWcvWnhQRFdieFZEZWlRWDJ6aW5XdExOdlE0VGlHYm0rc1F5OXZXMUNTelV5a2JrU0RlWHNSS3owKzNJV09SdTlRci8wQ0xka0w1bjM4QVExNmI5Q3BpZFNOYU5BNHFLZTZjdFh5TVhhZEdyUlNXb0x5L1U1NURlUHorNmZwaU5TTVpHMmRzbWxSRkk4enM1RmtiTjl6cjQvdk40TnVOcEc2a1F4YjdqMWJsVWZtZDB5NzJMWm1hRWlpb2RtSnBIV0ZHL0hFYzQvbGVXSDFtQTNucngvYUpoTkJjaGNPQVBPTFNNMG83MHJacXBwemNISHptTmsyWmtMeVR0OWt3WWZaSkVTRkc1MGN1VmlNNTRkUTNzcVNqQ2VlODlIcllHSTJKTFJJcEc1RVIybklXNW56M2U5YldoTGtaWklLTEt0MUpGTXpjbXVycWY4QSswNEZpNUp0a2dRY3MxMlNKTW1JSHdvemtpdVJ4bkwrTDRMY2pMU052Z0J5NzE4SzRtaWlhd0FBQUFCSlJVNUVya0pnZ2c9PSIgZmlsbD0ibm9uZSIgZmlsbC1ydWxlPSJub256ZXJvIiBzdHJva2U9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJidXR0IiBzdHJva2UtbGluZWpvaW49Im1pdGVyIi8+PHBhdGggZD0iTTIyNS44NTI1NywyMDkuMzYwNDFjMy43MDk1MSwzLjY2OTA1IDkuMjkxMzYsOC4xMzY2NyAzLjU2OTQsMTMuMTM3NjdjLTcuOTc1MDIsNS44NzQ2IC0xNi45MjQxNiwtNy43Njg5MyAtMTkuMDE2ODgsLTEyLjY3NDY4Yy0xLjg3NDMzLC00LjM0MjQ5IDEuNTQwNDUsLTcuNzI0NzQgNC40Mjg0OSwtMTAuNTk3ODFjNS42ODU0NCwtNS4yOTE3NSAxMC40MDc5OSwtMTAuMDE5NTkgMTYuNDk3MDIsLTguNTY5MDljNy41OTc2MSwxLjcwNDEgMy4wOTQxMSw4LjE3NjQ5IC0wLjIxMTgsMTEuMjQ5NzFjLTEuOTc5ODksMS44NzMwMiAtMy45NDE1NCwzLjg5MTM5IC01LjQxMjkzLDUuMTA5ODVjLTAuMzQ0ODcsMC43ODE2NyAtMC4zODA3MiwxLjY3MjIgMC4xNDY2OSwyLjM0NDM0eiIgZmlsbD0iI2ZmYWIxOSIgZmlsbC1ydWxlPSJldmVub2RkIiBzdHJva2U9IiMwMDAwMDAiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjwvZz48Zz48ZyBmaWxsLXJ1bGU9ImV2ZW5vZGQiPjxwYXRoIGQ9Ik0zMDIuMDY4MTgsMTU3LjI4MzA0Yy01LjQ5MTQ0LDQuOTQ5MjEgLTEzLjg2NTcsNS4wMzc1MyAtMTMuODY1Nyw1LjAzNzUzIiBmaWxsPSJub25lIiBzdHJva2U9IiMwMDAwMDAiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0zMDAuNDgxNTcsMTcxLjk0NDU2Yy03LjMzMDIyLDAuNjE3NTUgLTExLjg1MzI0LC0xLjg5NDA3IC0xMS44NTMyNCwtMS44OTQwNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwMDAwIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNMjYwLjUzNDMyLDExNy4xMjMxM2MwLjM5NDI1LC0wLjI1OTk1IDEuMDQ4NDcsLTAuMTI1NjMgMS4xNzY3NywwLjM5ODkzbDMuMzMzOTcsMTQuMDMxNjVjMCwwIDguMzUxMDQsNi4xOTg1MSAxMC44MTc1NSwxMC41MzMzNmM0LjE1NDUxLDcuMjI0OTcgNC4yNTU0NywxMy4xMTk1IDQuMjU1NDcsMTMuMTE5NWMwLDAgOS4yODUyLDIuNzk3ODMgMTAuODE4ODksMTAuMjcxNDFjMS41MzM2Nyw3LjQ3MzU4IC00LjMwMTI2LDIxLjU4OTUxIC0yOC45NDkyMSwyNi4zMTAxN2MtMjQuNjQ3OTYsNC43MjA2NiAtNDQuMzkxMTQsLTIuMDU5NzggLTUzLjYxNDMyLC0xNy4wMzgyOGMtOS4yMjMxNywtMTQuOTc4NDkgNS41MzY3MywtMzIuNzE2MzYgNC43NDU1NCwtMzEuNjcyNTdsLTIuNjMxMDcsLTIzLjQ1ODUxYy0wLjEyODMsLTAuNTI0NTYgMC41Mjg1NywtMC45MTQxNSAxLjA1MTE0LC0wLjY0OTU0bDE1Ljc5NTI2LDEwLjQyNzczYzAsMCA1LjkwNTIxLC0yLjE5NjU2IDEyLjA2MjM3LC0yLjQyNzE1YzMuNjY4NjMsLTAuMjQzMjggNi44MTA2OSwwLjAzNDY4IDkuODIwNDUsMC41NzM5M3oiIGZpbGw9IiNmZmFiMTkiIHN0cm9rZT0iIzAwMDAwMCIgc3Ryb2tlLWxpbmVjYXA9ImJ1dHQiIHN0cm9rZS1saW5lam9pbj0ibWl0ZXIiLz48cGF0aCBkPSJNMjc5LjcyMjQ2LDE1NS43Mjg0OWMwLDAgOS4wMjUyNiwyLjQwMzU4IDEwLjU1ODk0LDkuODc3MTVjMS41MzM2Nyw3LjQ3MzU4IC00LjgyMTgyLDIwLjkzMTk3IC0yOS4yMDcxNiwyNS41MjI5OWMtMzEuNzI5MjcsNi4zODczMiAtNDYuNjk1MzIsLTEyLjU0OTc4IC0zNy44NDkzLC0yNi4zODg0M2M4Ljg0NjY5LC0xMy45Njk2MiAyMy44NDgxLC0xLjk3NDIgMzQuODUzOTksLTIuNzA0MDFjOS40MzM1MiwtMC42MDY4NCAxMC41MjMzNSwtOC44NTI5MyAyMS42NDM1NCwtNi4zMDc3eiIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSJub25lIiBzdHJva2UtbGluZWNhcD0iYnV0dCIgc3Ryb2tlLWxpbmVqb2luPSJtaXRlciIvPjxwYXRoIGQ9Ik0yNTcuNTcyMzksMTU4LjYyODE4YzIuNzUwNDcsMC4wMTQwMSA1LjYzMDU5LDAuMjkwNjQgNS43NTY4OSwxLjIwODEzYzAuMTIxNjQsMS44MzQzMSAtMS44NjE2Niw1LjQ5MTYxIC0zLjk1NzkzLDUuNjExOTFjLTIuMzU4ODksMC4yNDk5NCAtNy44NDMxNSwtMy4wNTI0NSAtNy44MzI0OCwtNS4xNDgwNWMtMC4xMjI5NywtMS41NzIzNiAzLjQxNDAyLC0xLjY4NTMzIDYuMDMzNTEsLTEuNjcxOTl6IiBmaWxsPSIjMDAwMDAwIiBzdHJva2U9IiMwMDAwMDAiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0yMDEuNDc1OTIsMTU3LjQ2OTI5YzAsMCAxMS4yNDUxNiwzLjcyNDY2IDE1LjgwODYsNy44MDgyMyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwMDAwIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNMjE3LjY1NDA4LDE2OS44NjM2NGMtNS42NDMyNiwyLjE5Nzg5IC0xNS4zMjgwNiwwLjcwNzggLTE1LjMyODA2LDAuNzA3OCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwMDAwIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48Zz48cGF0aCBkPSJNMjczLjEwNTQ2LDE0My4zODI4MWMzLjc2ODI1LDUuOTEzMjEgMy44NjUyMSwxMi41OTM1OSAwLjE4NTkxLDE0LjkzMjQ3Yy0zLjY3OTMsMi4zMzg4NyAtOS42OTAxNCwtMC40NDIyOCAtMTMuNTg5MzcsLTYuMzU2MTZjLTAuMjE2ODgsLTAuMzQwMzQgMy43MDkxOSwtMTUuNzg2MzIgNC4wNDY1NSwtMTUuNzM3MjdjMy4yNTE5OSwwLjQ3MjkzIDYuNzc4MjEsMy4xMTQ0IDkuMzU2OTEsNy4xNjA5NnoiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iIzAwMDAwMCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTI3NS45ODE3MiwxNTIuNjI2NjVjLTAuMDA3MzMsMS40NDA3MyAtMS4wNjExNSwyLjYxNDE2IC0yLjM3MDg5LDIuNjA3NDljLTEuMzA5NzUsLTAuMDA2NjcgLTIuMzUxNTQsLTEuMTkwNzkgLTIuMzQ0MjEsLTIuNjMxNWMwLjAwNzMzLC0xLjQ0MDczIDEuMDYxMTUsLTIuNjE0MTYgMi4zNzA4OSwtMi42MDc0OWMxLjMwOTc1LDAuMDA2NjcgMi4zNTE1NCwxLjE5MDc5IDIuMzQ0MjEsMi42MzE1IiBmaWxsPSIjMDAwMDAwIiBzdHJva2U9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJidXR0IiBzdHJva2UtbGluZWpvaW49Im1pdGVyIi8+PC9nPjxnPjxwYXRoIGQ9Ik0yNDIuOTI2OTksMTUxLjk2MzM2YzEuMTQ5ODQsNC4zMzM2MSAwLjI3Njk4LDguNDczNzQgLTIuMjY5MDUsMTAuMjQ2MDdjLTQuMzM0ODQsMi40NjY1MSAtMTAuMDg4NDEsMC42MDM1MSAtMTMuOTg4MywtNS4xNzkzOWMtNC4wMzA4NywtNS43ODM1NyAtNC4yNTQ4LC0xMy4yNTA0OCAtMC4xNzk5LC0xNi4xMTEyNGMwLjMwODY3LC0wLjIyNjU5IDE2LjM1MTQyLDEwLjcyMTA3IDE2LjQzNzI1LDExLjA0NDU2eiIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjMDAwMDAwIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNMjQzLjEwOTQ0LDE1NS45NTE4NGMtMC4wMDczMywxLjQ0MDczIC0xLjA2MTE1LDIuNjE0MTYgLTIuMzcwODksMi42MDc0OWMtMS4zMDk3NSwtMC4wMDY2NyAtMi4zNTE1NCwtMS4xOTA3OSAtMi4zNDQyMSwtMi42MzE1YzAuMDA3MzMsLTEuNDQwNzMgMS4wNjExNSwtMi42MTQxNiAyLjM3MDg5LC0yLjYwNzQ5YzEuMzA5MDgsMC4xMzc2NCAyLjM1MTU0LDEuMTkwNzkgMi4zNDQyMSwyLjYzMTUiIGZpbGw9IiMwMDAwMDAiIHN0cm9rZT0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9ImJ1dHQiIHN0cm9rZS1saW5lam9pbj0ibWl0ZXIiLz48L2c+PC9nPjxwYXRoIGQ9Ik0yMzguNDY1MzEsMTc3LjMwNzU2aDE2LjM3MjA3IiBmaWxsPSJub25lIiBmaWxsLXJ1bGU9Im5vbnplcm8iIHN0cm9rZT0iIzAwMDAwMCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49Im1pdGVyIi8+PC9nPjwvZz48L2c+PC9nPjwvc3ZnPjwhLS1yb3RhdGlvbkNlbnRlcjoxMTUuODYzNjM5ODMxNTQyOTg6OTYuMTE5MjUyNjk1MzEyNS0tPg==">
+          <div style="font-size: 50px;">Добро пожаловать!</div>
+      </div>
+</div>
+
+    <div class="content">
+        <div class="information">
+           <b>Мемокот</b> —  главный персонаж в сериале "Мемокот". Обожает есть котлеты, а также ему очень нравятся приключения.
+        </div>
+        <div class="information">
+        <b>Аришка-Поваришка (Арина)</b> - жёлтая кошка, она помогает Мемокоту снимать приколы. Поваришка - потому что любит готовить еду.</div>
+        <div class="information">
+            <b>Чёрный</b> - не очень похож на дружелюбного... Ходят слухи, что убитая Бордовая кошка - его рук дело
+            <a href="https://biblioteka-meta-boga.fandom.com/ru/wiki/%D0%9C%D0%B5%D0%BC%D0%BE%D0%BA%D0%BE%D1%82_(%D1%81%D0%B5%D1%80%D0%B8%D0%B0%D0%BB)" ><div class="link">Чт. подробнее</div></a>
+        </div>
+    </div>
+    <div class="part2">
+        <div class="content"> 
+          <div class="content_group image-and-text right" style="max-width: 700px;">  
+            <img src='https://www.svgrepo.com/show/524392/cat.svg' style="float:right;" height="100px" width="135px">
+  Мемокот — уникальный сериал, созданный скретчером Emerald_2011, по мотивам сериалов Шизанутый Кот и КЭТИ-ГОРОД. Он объединяет борьбу за добро КЭТИ-ГОРОДА и некую мемность (шизанутость) от Шизанутого Кота...
+<br> <br>
+            Данный сайт создан на основе сайта скретчера scratch_craft_2
+        </div>
+        </div>        
+        </div>
+        </div>
+    </div>
+     <div class="content"> 
+        <div class="content_group contributors-list">
+        <a class="button contributor-type1" href="https://t.me/MEMOKOT2025">
+          <img src="https://i.pinimg.com/originals/0c/02/17/0c02179e0d7bce55b2af131f3d22fc1e.png">
+        </a>
+        <a class="button contributor-type1" href="https://scratch.mit.edu/studios/36395425/">
+          <img src="https://scratch-craft-2.github.io/files/img/scratch.svg">
+        </a>
+      </div>
+      </div>
+</body>
